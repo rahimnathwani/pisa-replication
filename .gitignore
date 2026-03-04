@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+
+# Large OECD source files (download via uv run main.py)
+data/oecd*.zip
+data/oecd/
+data/oecd2018/

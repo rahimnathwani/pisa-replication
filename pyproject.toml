@@ -1,0 +1,13 @@
+[project]
+name = "pisa-replication"
+version = "0.1.0"
+description = "Fully reproducible PISA 2022 ranking replication"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "requests",
+    "tqdm",
+    "matplotlib",
+    "pyreadstat"
+]
